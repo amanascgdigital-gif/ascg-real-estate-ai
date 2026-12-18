@@ -1,0 +1,7 @@
+{
+  "name": "ascg-real-estate-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ASCG Digital real-estate AI assistant portfolio demo",
+  "scripts": { "dev": "vercel dev" }
+}
